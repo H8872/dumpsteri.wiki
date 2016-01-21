@@ -5,6 +5,10 @@
 [tästeipääse](lawl)
 
 
+| Otus | nimi | paino | Korkeus |
+|:---:|:---:|:---:|:---:|
+|Raimo|Jarmo|1800kg|275 cm|
+
 _eiiikä ole_
 
 * hurdur
