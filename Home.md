@@ -1,5 +1,5 @@
-Welcome to the dumpsteri wiki!
+##Welcome to the dumpsteri wiki!
 
-*hurdur
-*asdf
-*hurhur
+* hurdur
+* asdf
+* hurhur
