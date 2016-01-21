@@ -7,7 +7,7 @@
 
 | Otus | nimi | paino | Korkeus |
 |:---:|:---:|:---:|:---:|
-|Raimo|Jarmo|1800kg|275 cm|
+| Raino | Jarmo | 1800kg | 275 cm |
 
 _eiiikä ole_
 
