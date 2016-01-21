@@ -4,6 +4,8 @@
 [tästä kissen kotipaikkakunnalle](kissann kotipaikkakunta)
 [tästeipääse](lawl)
 
+[lucidchart juttu](https://www.lucidchart.com/documents/view/56671893-c1df-4f18-9d47-8b476e59840d)
+
 
 | Otus | nimi | paino | Korkeus |
 |:---:|:---:|:---:|:---:|
