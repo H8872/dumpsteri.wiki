@@ -6,7 +6,7 @@
 
 [lucidchart juttu](https://www.lucidchart.com/documents/view/56671893-c1df-4f18-9d47-8b476e59840d)
 
-
+https://github.com/narsuman/sikala/wiki
 | Otus | nimi | paino | Korkeus |
 |:---:|:---:|:---:|:---:|
 | Raino | Jarmo | 1800kg | 275 cm |
